@@ -43,6 +43,7 @@ public class OrthName extends Name implements DSet.Entry
     /** For unserialization. */
     public OrthName ()
     {
+        super(null);
     }
 
     /** Create a new Orthname with the given display name and id. */

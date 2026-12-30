@@ -22,6 +22,7 @@ public class AuthName extends Name
     /** Used when unserializing. */
     public AuthName ()
     {
+        super(null);
     }
 
     /** Returns this session's unique id. */
